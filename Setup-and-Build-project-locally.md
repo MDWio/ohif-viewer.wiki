@@ -1,3 +1,4 @@
+### Setup Project
 1. Clone the project
    * `git clone https://github.com/MDWio/ohif-viewer.git`
 2. Move to the project's directory
@@ -10,3 +11,11 @@
    * `yarn install`
 6. Run the project
    * `yarn run dev`
+### Build for Prod
+1. Run build command
+   * `yarn run build`
+2. Move to dist directory
+   * `cd platform/viewer/dist/`
+3. Create zip (it also can be done via GUI)
+   * `zip -r viewer-dist-[new_version_number].zip ./`
+4. Send created zip to administrator to update Prod
