@@ -4,7 +4,7 @@
 2. Move to the project's directory
    * `cd ohif-viewer/`
 3. Switch to dev branch
-   * git checkout dev
+   * `git checkout dev`
 4. The project uses yarn package manager so make sure you have support of yarn, if not then run this command
    * `sudo npm install --global yarn`
 5. The project requires node version < 18. v16 is satisfying. You can use nvm to switch to the 16 version in the project (it has .nvmrc file). If you don't have nvm then you need to configure it in your environment. This is nvm [docs](https://github.com/nvm-sh/nvm).
